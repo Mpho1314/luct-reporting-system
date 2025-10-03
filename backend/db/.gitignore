@@ -1,3 +1,4 @@
-*.sql  # Exclude sensitive SQL dumps
-!schema.sql  # Include schema file if needed
-.env  # Exclude environment variables with DB credentials
+node_modules/
+.env
+*.log
+dist/
