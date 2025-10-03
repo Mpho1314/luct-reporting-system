@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  background-color: #E5E5E5; /* Light grey background */
+}
+
+.pl-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+  background: linear-gradient(90deg, #333333, #4D4D4D);
+  padding: 0;
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+}
+
+.pl-title {
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.pl-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.pl-buttons button {
+  background-color: #4D4D4D;
+  border: none;
+  padding: 5px 16px;
+  color: #FFFFFF;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pl-buttons button:hover {
+  background-color: #666666;
+}
+
+.btn-logout {
+  background-color: #B00000; /* Red for logout to maintain visibility */
+}
+
+.btn-logout:hover {
+  background-color: #CC3333;
+}
+
+.dashboard-content {
+  padding: 20px;
+  margin-top: 80px;
+}
+
+.add-course-form {
+  background-color: #F9F9F9;
+  border: 1px solid #B0B0B0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.add-course-form input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #B0B0B0;
+  border-radius: 4px;
+}
+
+.add-course-form input:focus {
+  border-color: #666666;
+  outline: none;
+}
+
+.add-course-form button {
+  background-color: #333333;
+  color: #FFFFFF;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.add-course-form button:hover {
+  background-color: #4D4D4D;
+}
